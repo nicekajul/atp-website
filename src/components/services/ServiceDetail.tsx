@@ -8,6 +8,7 @@ import InlineLeadForm from '@/components/forms/InlineLeadForm'
 import DecisionFriction from '@/components/ui/DecisionFriction'
 import ServiceProof from '@/components/services/ServiceProof'
 import PaymentNote from '@/components/services/PaymentNote'
+import JuniorIllustrationShowcase from '@/components/services/JuniorIllustrationShowcase'
 import Badge from '@/components/ui/Badge'
 import { BLACK_FRIDAY } from '@/data/promos'
 import styles from './ServiceDetail.module.css'
@@ -70,6 +71,8 @@ export default function ServiceDetail({ service }: ServiceDetailProps) {
           </div>
         </Container>
       </section>
+
+      {service.slug === 'authors-tranquility-junior' && <JuniorIllustrationShowcase />}
 
       {service.packages && service.packages.length > 1 ? (
         <section id="pricing" className={styles.pricingSection}>
